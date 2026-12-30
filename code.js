@@ -1,3 +1,4 @@
+```javascript
 /**
  * BACKEND GOOGLE APPS SCRIPT UNTUK KOMDIGI JATIMers WORKPLAN
  * Cara Pasang:
@@ -79,3 +80,4 @@ function doPost(e) {
       .setMimeType(ContentService.MimeType.JSON);
   }
 }
+```
